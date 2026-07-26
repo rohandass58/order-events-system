@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+*.log
+
+# Environment secrets — never commit real credentials
+.env
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
